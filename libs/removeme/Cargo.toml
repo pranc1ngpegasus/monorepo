@@ -1,0 +1,13 @@
+[package]
+edition.workspace = true
+name = "removeme"
+publish.workspace = true
+version.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true
