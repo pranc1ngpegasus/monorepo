@@ -1,0 +1,9 @@
+[licenses]
+allow = []
+
+[licenses.private]
+ignore = true
+
+[sources]
+unknown-git = "deny"
+unknown-registry = "deny"
